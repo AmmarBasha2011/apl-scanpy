@@ -3,7 +3,7 @@
  "package": "scanpy",
  "version": "1.0.0",
  "title": "مكتبة scanpy للغة APL",
- "description": "مكتبة scanpy للغة APL. كلمات عربية للغة APL تلف حزمة scanpy.",
+ "description": "تحليل الخلايا المفردة بأسماء عربية: التعبير الجيني والعناقيد.",
  "entry": "scanpy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
